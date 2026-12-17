@@ -276,8 +276,6 @@ body.menu-open .menu-toggle span:not(.sr-only) { background: var(--verde); }
   color: var(--creme);
 }
 .hero__title em { font-weight: 500; color: var(--salvia); }
-.hero__meta { max-width: 340px; padding-bottom: .5rem; }
-.hero__lead { font-size: clamp(1rem, 1.15vw, 1.12rem); line-height: 1.5; color: rgba(252,250,245,.88); margin-bottom: 1.4rem; }
 
 /* header transparente sobre o hero */
 .site-header:not(.is-scrolled) .brand,

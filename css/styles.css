@@ -293,6 +293,22 @@ body.menu-open .site-header .menu-toggle { background: var(--creme); }
   .hero__content { flex-direction: column; align-items: flex-start; }
 }
 
+/* celular: foto inteira no topo e o texto começa abaixo dos rostos (Gabi e cães) */
+@media (max-width: 640px) {
+  /* ocupa a tela toda: a foto cresce para preencher, o texto fica embaixo */
+  .hero { height: auto; min-height: 100vh; min-height: 100svh; display: flex; flex-direction: column; }
+  .hero__bg { position: relative; inset: auto; width: 100%; min-height: 150vw; flex: 1 0 auto; } /* 150vw = altura da foto inteira (1066×1600) */
+  .hero__bg img { position: absolute; inset: 0; }
+  .hero__bg::after {
+    content: ""; position: absolute; inset: 0 0 -2px; pointer-events: none; /* -2px: cobre a emenda de subpixel na borda da foto */
+    background:
+      linear-gradient(180deg, rgba(20,26,17,.45) 0%, rgba(20,26,17,0) 16%),
+      linear-gradient(180deg, rgba(43,54,36,0) 66%, rgba(43,54,36,.85) 86%, var(--verde-900) 96%);
+  }
+  .hero__shade { display: none; }
+  .hero__content { margin-top: -25%; padding-bottom: 48px; }
+}
+
 /* =========================================================
    HISTÓRIA (sticky)
    ========================================================= */

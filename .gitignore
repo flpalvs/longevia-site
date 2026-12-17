@@ -1,0 +1,7 @@
+# Material de trabalho do cliente: não publicar
+.claude/
+*.pdf
+fotos/
+marca/
+Thumbs.db
+desktop.ini
